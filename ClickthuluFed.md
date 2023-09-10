@@ -15,10 +15,10 @@ Eventually, we plan to make ClickthuluFed running on the ActivityPub protocol, i
 ## So, without further adieu...
 
 * [Installing ClickthuluFed](https://github.com/clickthulu/clickthulufed/wiki/Installing-ClickthuluFed)
-* Personal Management
-* Server Management
-* Server Administration
-* Comic Management
+* Backend Functions
+  * Account Administration
+* Frontend Functions
+  * Online Comics
 
 
 
