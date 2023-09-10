@@ -14,7 +14,7 @@ Eventually, we plan to make ClickthuluFed running on the ActivityPub protocol, i
 
 ## So, without further adieu...
 
-* Installation
+* [Installing ClickthuluFed](https://github.com/clickthulu/clickthulufed/wiki/Installing-ClickthuluFed)
 
 
 
