@@ -20,5 +20,8 @@ Eventually, we plan to make ClickthuluFed running on the ActivityPub protocol, i
 * Frontend Functions
   * Online Comics
 
+## Progress
+
+[ActivityPubWishlist]
 
 
