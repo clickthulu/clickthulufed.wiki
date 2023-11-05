@@ -22,6 +22,6 @@ Eventually, we plan to make ClickthuluFed running on the ActivityPub protocol, i
 
 ## Progress
 
-[ActivityPubWishlist]
+[Activity Pub Wishlist](https://github.com/clickthulu/clickthulufed/wiki/Activity-Pub-Wishlist)
 
 
